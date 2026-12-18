@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Duel — a harbor card game of lit and snuffed lanterns</title>
+<meta name="description" content="Duel 6 rival keepers across 5 harbors. Every card lights or snuffs a lantern on a shared 3x3 grid; lit lanterns multiply damage, snuffed ones feed your rival.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lanternfall Duel game canvas"></canvas>
+  <p id="hint">Click cards or press 1-6 · Space ends your turn · M toggles sound</p>
+  <noscript><p>Lanternfall Duel needs JavaScript to light its lanterns.</p></noscript>
+</main>
+<script src="src/cards.js"></script>
+<script src="src/keepers.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/art.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
